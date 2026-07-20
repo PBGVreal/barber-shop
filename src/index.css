@@ -1,4 +1,9 @@
 @import "tailwindcss";
+@import "tailwindcss";
+
+.font-montserrat {
+  font-family: 'Montserrat', sans-serif;
+}
 
 @theme {
   --animate-fadeIn: fadeIn 1s ease-out forwards;
