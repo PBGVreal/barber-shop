@@ -1,16 +1,27 @@
-# React + Vite
+# Gentleman's Cut — Premium Barbershop Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A minimalist, high-performance landing page experience built for a modern premium barbershop. This project features an advanced online appointment scheduling system with custom-built interactive inputs and direct asynchronous database integration.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
+Check out the live application here: **[barber-shop-pbgv.web.app](https://barber-shop-pbgv.web.app)**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🛠️ Tech Stack & Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **React.js & Vite** — Ultra-fast development server and optimized production builds.
+* **Tailwind CSS** — Modern, utility-first styling focusing on a dark, premium aesthetic.
+* **Firebase Firestore** — Asynchronous real-time database integration to capture and store client reservations.
+* **Custom Stateful Dropdowns** — Fully custom-built components for animated country code/prefix selectors and service selection (built purely with React state, bypassing native select limitations).
+* **Responsive Layout** — Tailored experience across mobile, tablet, and desktop devices.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 💻 Getting Started Locally
+
+To run this project on your machine, follow these steps:
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/PBGVreal/barber-shop.git](https://github.com/PBGVreal/barber-shop.git)
+   cd barber-shop
